@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uday's Portfolio</title>
+    <style>
+        /* Global Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+            margin-bottom: 0.5em;
+        }
+        a {
+            text-decoration: none;
+            color: #3498db;
+        }
+        a:hover {
+            color: #2ecc71;
+        }
+        /* Navigation Styles */
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1em;
+            background-color: #3498db;
+            color: #fff;
+        }
+        .nav a {
+            color: #fff;
+        }
+        /* Home Page Styles */
+        .home {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2em;
+        }
+        .home .project-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1em;
+        }
+        .home .project-card {
+            background-color: #fff;
+            padding: 1em;
+            border: 1px solid #ddd;
+            border-radius: 0.5em;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .home .project-card:hover {
+            transform: translateY(-0.5em);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+        /* Projects Page Styles */
+        .projects {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2em;
+        }
+        .projects .project-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1em;
+        }
+        .projects .project-card {
+            background-color: #fff;
+            padding: 1em;
+            border: 1px solid #ddd;
+            border-radius: 0.5em;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        /* About Page Styles */
+        .about {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2em;
+        }
+        .about .skill-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5em;
+        }
+        .about .skill-badge {
+            background-color: #2ecc71;
+            color: #fff;
+            padding: 0.5em 1em;
+            border-radius: 0.5em;
+        }
+        /* Contact Page Styles */
+        .contact {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2em;
+        }
+        .contact .contact-form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1em;
+            border: 1px solid #ddd;
+            border-radius: 0.5em;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .contact .contact-form input, .contact .contact-form textarea {
+            width: 100%;
+            padding: 0.5em;
+            margin-bottom: 1em;
+            border: 1px solid #ddd;
+            border-radius: 0.5em;
+        }
+        .contact .contact-form button {
+            background-color: #3498db;
+            color: #fff;
+            padding: 0.5em 1em;
+            border: none;
+            border-radius: 0.5em;
+            cursor: pointer;
+        }
+        /* Responsive Styles */
+        @media only screen and (max-width: 768px) {
+            .home .project-cards, .projects .project-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media only screen and (max-width: 480px) {
+            .home .project-cards, .projects .project-cards {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <!-- Home Page -->
+    <section id="home" class="home">
+        <h1>Welcome to Uday's Portfolio</h1>
+        <p>Explore my projects and skills below.</p>
+        <div class="project-cards">
+            <div class="project-card">
+                <h2>Project 1</h2>
+                <p>This is a description of project 1.</p>
+            </div>
+            <div class="project-card">
+                <h2>Project 2</h2>
+                <p>This is a description of project 2.</p>
+            </div>
+            <div class="project-card">
+                <h2>Project 3</h2>
+                <p>This is a description of project 3.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Projects Page -->
+    <section id="projects" class="projects">
+        <h1>My Projects</h1>
+        <p>Here are some of my notable projects.</p>
+        <div class="project-cards">
+            <div class="project-card">
+                <h2>Project 1</h2>
+                <p>This is a description of project 1.</p>
+            </div>
+            <div class="project-card">
+                <h2>Project 2</h2>
+                <p>This is a description of project 2.</p>
+            </div>
+            <div class="project-card">
+                <h2>Project 3</h2>
+                <p>This is a description of project 3.</p>
+            </div>
+        </div>
+    </section>
+    <!-- About Page -->
+    <section id="about" class="about">
+        <h1>About Me</h1>
+        <p>Here are some of my skills and qualifications.</p>
+        <div class="skill-badges">
+            <div class="skill-badge">Skill 1</div>
+            <div class="skill-badge">Skill 2</div>
+            <div class="skill-badge">Skill 3</div>
+        </div>
+    </section>
+    <!-- Contact Page -->
+    <section id="contact" class="contact">
+        <h1>Get in Touch</h1>
+        <p>Send me a message or download my resume.</p>
+        <div class="contact-form">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Message"></textarea>
+            <button>Send</button>
+        </div>
+        <button class="resume-download-button">Download Resume</button>
+    </section>
+    <script>
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        // Project Card Hover
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mouseover', function () {
+                this.style.transform = 'translateY(-0.5em)';
+                this.style.boxShadow = '0 0 20px rgba(0, 0, 0, 0.2)';
+            });
+            card.addEventListener('mouseout', function () {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = '0 0 10px rgba(0, 0, 0, 0.1)';
+            });
+        });
+        // Skill Badge Animation
+        document.querySelectorAll('.skill-badge').forEach(badge => {
+            badge.style.animation = 'skill-badge-animation 2s';
+        });
+        // Testimonial Slider
+        const testimonials = document.querySelectorAll('.testimonial');
+        let currentTestimonial = 0;
+        setInterval(function () {
+            testimonials[currentTestimonial].style.display = 'none';
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            testimonials[currentTestimonial].style.display = 'block';
+        }, 5000);
+        // Contact Form Validation
+        document.querySelector('.contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.querySelector('input[name="name"]').value;
+            const email = document.querySelector('input[name="email"]').value;
+            const message = document.querySelector('textarea[name="message"]').value;
+            if (name && email && message) {
+                // Send the form data to the server
+                console.log('Form submitted successfully!');
+            } else {
+                alert('Please fill out all the fields.');
+            }
+        });
+        // Resume Download Button
+        document.querySelector('.resume-download-button').addEventListener('click', function () {
+            // Trigger the download of the resume
+            console.log('Resume downloaded successfully!');
+        });
+    </script>
+</body>
+</html>
